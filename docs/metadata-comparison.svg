@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480" role="img" aria-labelledby="title desc">
+  <title id="title">Image Metadata Cleaner — before and after</title>
+  <desc id="desc">An anonymized real PNG sample. Before: two text chunks, 80,887 bytes. After: no text chunks, zero bytes. Same dimensions, pixel data and compressed IDAT stream.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <style>text{font-family:Arial,Helvetica,sans-serif} .title{font-size:29px;font-weight:700;fill:#f8fafc}.sub{font-size:15px;fill:#b7c5dd}.label{font-size:14px;font-weight:700;letter-spacing:1.5px}.num{font-size:34px;font-weight:700;fill:#f8fafc}.body{font-size:16px;fill:#dbe5f5}.small{font-size:13px;fill:#9eafc9}.ok{fill:#6ee7b7;font-weight:700;font-size:15px}</style>
+  </defs>
+  <rect width="1040" height="480" rx="22" fill="url(#bg)"/>
+  <text x="42" y="48" class="title">Metadata removed, image preserved</text>
+  <text x="42" y="75" class="sub">Measured on one real ComfyUI PNG · anonymized sample · 1536 × 1744</text>
+  <rect x="42" y="101" width="443" height="248" rx="14" fill="#1e293b" stroke="#475569"/>
+  <rect x="555" y="101" width="443" height="248" rx="14" fill="#102e30" stroke="#31786a"/>
+  <text x="65" y="134" class="label" fill="#fbbf24">BEFORE</text>
+  <text x="578" y="134" class="label" fill="#6ee7b7">AFTER</text>
+  <text x="65" y="177" class="num">80,887 B</text>
+  <text x="578" y="177" class="num">0 B</text>
+  <text x="65" y="198" class="small">PNG text chunk bytes · 2 chunks</text>
+  <text x="578" y="198" class="small">PNG text chunk bytes · 0 chunks</text>
+  <rect x="65" y="216" width="397" height="12" rx="6" fill="#334155"/>
+  <rect x="65" y="216" width="46.5" height="12" rx="6" fill="#fbbf24"/>
+  <rect x="111.5" y="216" width="350.5" height="12" rx="6" fill="#fb923c"/>
+  <rect x="578" y="216" width="397" height="12" rx="6" fill="#244547"/>
+  <text x="65" y="257" class="body">prompt</text><text x="462" y="257" text-anchor="end" class="body">9,472 B</text>
+  <text x="65" y="282" class="body">workflow</text><text x="462" y="282" text-anchor="end" class="body">71,415 B</text>
+  <text x="578" y="257" class="body">prompt</text><text x="975" y="257" text-anchor="end" class="ok">Removed</text>
+  <text x="578" y="282" class="body">workflow</text><text x="975" y="282" text-anchor="end" class="ok">Removed</text>
+  <path d="M65 298H462M578 298H975" stroke="#64748b" stroke-opacity=".45"/>
+  <text x="65" y="326" class="body">File size</text><text x="462" y="326" class="body" text-anchor="end">2,627,849 B</text>
+  <text x="578" y="326" class="body">File size</text><text x="975" y="326" class="body" text-anchor="end">2,546,962 B</text>
+  <path d="M504 225H535m-8-8 8 8-8 8" fill="none" stroke="#a5b4fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42" y="369" width="956" height="70" rx="12" fill="#0f172a" stroke="#334155"/>
+  <text x="65" y="396" class="ok">100% of sample text chunks removed</text>
+  <text x="65" y="419" class="small">80,887 bytes saved · 3.08% smaller</text>
+  <text x="578" y="396" class="ok">Pixel SHA-256: identical</text>
+  <text x="578" y="419" class="small">39 IDAT chunks unchanged · no re-encoding</text>
+  <text x="42" y="461" class="small">Counts include PNG chunk framing. Original filename and text contents intentionally omitted.</text>
+</svg>

@@ -1,0 +1,9 @@
+/dist/
+/bin/
+/obj/
+.vs/
+*.user
+*.pdb
+*.zip
+__pycache__/
+Cleaned/
