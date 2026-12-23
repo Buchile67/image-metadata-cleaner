@@ -72,3 +72,22 @@ with TemporaryDirectory() as temp:
     bad.write_bytes((p/"wrong.jpg").read_bytes()[:-4])
     run(bad,1)
     assert not (p/"Cleaned"/bad.name).exists()
+
+    # Synthetic column-major alpha payload. No user images or prompts required.
+    import gzip
+    for magic in (b"stealth_pngcomp", b"stealth_pnginfo", b"ordinary_alpha_"):
+        payload = gzip.compress(secret) if magic.endswith(b"comp") else secret
+        blob = magic + (len(payload)*8).to_bytes(4, "big") + payload
+        src = im.convert("RGBA")
+        src.putpixel((79, 59), (23, 42, 67, 70))
+        expected = src.copy()
+        for i, bit in enumerate("".join(format(v, "08b") for v in blob)):
+            xy = divmod(i, src.height)
+            src.putpixel(xy, src.getpixel(xy)[:3] + (254+int(bit),))
+        path = p/(magic.decode()+".png")
+        src.save(path)
+        run(path)
+        with Image.open(p/"Cleaned"/path.name) as cleaned:
+            target = expected if magic.startswith(b"stealth") else src
+            assert cleaned.tobytes() == target.tobytes()
+        print("PASS",path.name)

@@ -2,7 +2,7 @@
 
 [![Translate to Chinese](docs/translate-zh.svg)](README.zh-CN.md)
 
-Remove ComfyUI prompts/workflows and common photo metadata **without re-encoding the image**. Runs offline on Windows 10/11.
+Remove ComfyUI prompts/workflows, common photo metadata and supported NovelAI alpha-channel payloads. Ordinary cleaning preserves compressed image data; removing hidden alpha payloads requires PNG re-encoding. Runs offline on Windows 10/11.
 
 ## Quick start
 

@@ -2,7 +2,7 @@
 
 [![Translate to English](docs/translate-en.svg)](README.md)
 
-**无须重新编码图片**，批量清除 ComfyUI 提示词、工作流及照片常见元数据。支持 Windows 10/11，完全本地运行。
+清理 ComfyUI 提示词、工作流、常见照片元数据及受支持的 NovelAI 透明通道隐写。普通清理保留原压缩数据；清除透明通道隐写需要重新编码 PNG。支持 Windows 10/11，完全离线运行。
 
 ## 快速开始
 
